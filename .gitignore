@@ -1,1 +1,7 @@
+<<<<<<< HEAD
 .env
+=======
+.env
+*env
+./venv
+>>>>>>> eeddf8d (env setup)
